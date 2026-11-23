@@ -5,7 +5,7 @@
     <link>https://mareeshissar.github.io/</link>
       <atom:link href="https://mareeshissar.github.io/index.xml" rel="self" type="application/rss+xml" />
     <description>Mareesh Kumar Issar</description>
-    <generator>Wowchemy (https://wowchemy.com)</generator><language>en-us</language><copyright>© 2021 | Mareesh Kumar Issar | Permanent Beta</copyright><lastBuildDate>Mon, 06 Dec 2021 10:00:00 +0000</lastBuildDate>
+    <generator>Wowchemy (https://wowchemy.com)</generator><language>en-us</language><copyright>© 2026 | Mareesh Kumar Issar | Permanent Beta</copyright><lastBuildDate>Mon, 06 Dec 2021 10:00:00 +0000</lastBuildDate>
     <image>
       <url>https://mareeshissar.github.io/media/icon_hu9d40ff5ebbc938ffe0082d8c7f94f7d0_176719_512x512_fill_lanczos_center_3.png</url>
       <title>Mareesh Kumar Issar</title>
@@ -181,13 +181,13 @@ $$&lt;/p&gt;
 &lt;/code&gt;&lt;/pre&gt;
 &lt;p&gt;Press &lt;code&gt;Space&lt;/code&gt; to play!&lt;/p&gt;
 &lt;span class=&#34;fragment &#34; &gt;
-   One 
+  One
 &lt;/span&gt;
 &lt;span class=&#34;fragment &#34; &gt;
-   **Two** 
+  &lt;strong&gt;Two&lt;/strong&gt;
 &lt;/span&gt;
 &lt;span class=&#34;fragment &#34; &gt;
-   Three 
+  Three
 &lt;/span&gt;
 &lt;hr&gt;
 &lt;p&gt;A fragment can accept two optional parameters:&lt;/p&gt;
