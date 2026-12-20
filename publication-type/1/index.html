@@ -248,7 +248,7 @@
   
   
   
-  <link rel="stylesheet" href="/css/wowchemy.0ba14c2b52599b9da1551de9353bbacb.css" />
+  <link rel="stylesheet" href="/css/wowchemy.0e6b3ff9e9af5e9fd477db11fe13c31d.css" />
 
   
 
@@ -1001,7 +1001,8 @@ function makeTile() {
 }
 
 function sizeBoard() {
- var w = board.parentNode.clientWidth;
+ var cs = getComputedStyle(board.parentNode);
+ var w = board.parentNode.clientWidth - parseFloat(cs.paddingLeft) - parseFloat(cs.paddingRight);
  var newCols = w < 640 ? 14 : 22, gap = 4;
  var tw = Math.max(14, Math.min(42, Math.floor((w - (newCols - 1) * gap) / newCols)));
  if (newCols !== cols) {                     
@@ -1232,6 +1233,7 @@ function fly() {
  place();
  t0 = performance.now();
  raf = requestAnimationFrame(frame);
+ document.dispatchEvent(new CustomEvent('cranes:fly', { detail: { duration: DURATION * 1000 } }));
 }
 
 
@@ -1264,6 +1266,7 @@ window.addEventListener('resize', function () { if (raf) place(); });
 })();
 </script>
 <script src="/js/origami-crane.js" defer></script>
+<script src="/js/season-sky.js" defer></script>
 
 
   
